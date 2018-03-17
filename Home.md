@@ -1,1 +1,3 @@
-Welcome to the notion-core wiki!
+Welcome to the notion-core Plugin!
+
+17/03/2018 Notion Text Block Shortcode -- Development Started
